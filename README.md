@@ -14,7 +14,7 @@ The primary objective is to enable communication between resources in different 
 
 The following diagram illustrates the AWS VPC Peering architecture, including network components, EC2 instances, route tables, and private communication flow.
 
-![AWS VPC Peering Architecture](architecture/architecture-of-vpc-peering.png)
+![AWS VPC Peering Architecture](architecture/architecture-of-vpc-peering.jpeg)
 
 ## AWS Services Used
 
