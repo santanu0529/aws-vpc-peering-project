@@ -12,9 +12,9 @@ The primary objective is to enable communication between resources in different 
 
 ## Architecture
 
-<!-- Add your architecture diagram here -->
+The following diagram illustrates the AWS VPC Peering architecture, including network components, EC2 instances, route tables, and private communication flow.
 
-![AWS VPC Peering Architecture](architecture/vpc-peering-diagram.png)
+![AWS VPC Peering Architecture](architecture/architecture-of-vpc-peering.png)
 
 ## AWS Services Used
 
@@ -70,7 +70,51 @@ Include the commands used and screenshots showing the results.
 
 ## Screenshots
 
-Implementation screenshots are available in the `screenshots/` directory.
+### 1. VPC Configuration
+
+**VPC A**
+
+![VPC A](screenshots/vpc-a.png)
+
+**VPC B**
+
+![VPC B](screenshots/vpc-b.png)
+
+### 2. EC2 Instance Configuration
+
+![EC2 Instances](screenshots/ec2-instances.png)
+
+### 3. VPC Peering Connection
+
+![VPC Peering](screenshots/vpc-peering.png)
+
+### 4. Route Table Configuration
+
+**VPC A - Private Route Table**
+
+![Private Route A](screenshots/private-route-a.png)
+
+**VPC A - Public Route Table**
+
+![Public Route A](screenshots/public-route-a.png)
+
+**VPC B - Private Route Table**
+
+![Private Route B](screenshots/private-route-b.png)
+
+### 5. Security Group Configuration
+
+**App-A Security Group**
+
+![App A Security Group](screenshots/sg-app-a.png)
+
+**App-B Security Group**
+
+![App B Security Group](screenshots/sg-app-b.png)
+
+**Bastion Host Security Group**
+
+![Bastion Security Group](screenshots/sg-bastion.png)
 
 ## Key Learnings
 
